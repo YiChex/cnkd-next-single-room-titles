@@ -1,0 +1,11 @@
+{
+  "apiVersion": 2,
+  "name": "单房间称号",
+  "internalName": "cnkd.single-room-titles",
+  "author": "CNKD",
+  "description": "本地称号样式、UID 授权和原版战役室外观",
+  "main": "net.cnkd.titles.TitlesPlugin",
+  "version": "1.0.0",
+  "supportedVersions": "[1.3.0,2.0.0)",
+  "capabilities": ["player-presentation", "player-commands", "console-commands", "scheduler"]
+}
